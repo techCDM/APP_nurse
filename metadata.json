@@ -1,0 +1,6 @@
+{
+  "name": "투석장비 가이드",
+  "description": "병원 현장(간호사·엔지니어)을 위한 혈액투석 장비 에러코드 조회, 조치 가이드, 외부 폼 제보 및 미등록 에러 AI 안내 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

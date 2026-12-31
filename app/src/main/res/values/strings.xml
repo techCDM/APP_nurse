@@ -1,0 +1,69 @@
+<resources>
+    <string name="app_name">투석장비 가이드</string>
+    <string name="app_tagline">현장 에러코드 조회 및 표준 조치 매뉴얼</string>
+
+    <!-- 내비게이션 탭 -->
+    <string name="nav_home">홈</string>
+    <string name="nav_search">검색</string>
+    <string name="nav_report">제보·문의</string>
+    <string name="nav_role_switch">역할 변경</string>
+
+    <!-- 역할 -->
+    <string name="role_nurse">간호사</string>
+    <string name="role_nurse_desc">알람 확인 · 응급 1차 조치 중심</string>
+    <string name="role_engineer">엔지니어</string>
+    <string name="role_engineer_desc">점검 절차 · 부품/센서 원인 분석</string>
+
+    <!-- 로그인 -->
+    <string name="login_title">담당 역할을 선택하세요</string>
+    <string name="login_subtitle">별도 비밀번호 없이 즉시 현장에서 조회할 수 있습니다.\n추후 Firebase 계정 로그인으로 교체 가능합니다.</string>
+    <string name="login_name_label">이름 또는 근무 구역 (선택)</string>
+    <string name="login_name_hint">예: 인공신장실 A구역 / 김민수</string>
+    <string name="login_start_button">가이드 시작하기</string>
+
+    <!-- 홈 -->
+    <string name="home_notice_badge">현장 공지</string>
+    <string name="home_notice_open">공지 상세</string>
+    <string name="home_quick_search_title">에러코드·증상 빠른 검색</string>
+    <string name="home_quick_search_hint">코드 숫자(예: 101) 또는 증상 입력</string>
+    <string name="home_stats_title">자료 업데이트 현황</string>
+    <string name="home_stats_total">등록 에러코드</string>
+    <string name="home_stats_models">지원 기종</string>
+    <string name="home_stats_updated">최근 수정일</string>
+    <string name="home_top_errors_title">자주 찾는 에러 TOP</string>
+    <string name="home_refresh">동기화</string>
+
+    <!-- 검색 -->
+    <string name="search_title">에러코드 Q&amp;A 검색</string>
+    <string name="search_input_placeholder">에러코드(예: E-101) 또는 증상(온도, 누출)</string>
+    <string name="search_cache_hit_banner">로컬 매뉴얼에서 %1$d건을 찾았습니다. (AI 호출 절약)</string>
+    <string name="search_no_result_title">등록된 로컬 자료가 없습니다</string>
+    <string name="search_no_result_desc">아래 버튼으로 AI 참고 가이드를 요청하거나,\n제보 화면에서 신규 등록을 요청해 주세요.</string>
+    <string name="search_ai_button">AI 답변 요청</string>
+    <string name="search_ai_button_disabled">검색결과가 없을 때만 활성화</string>
+    <string name="search_ai_disclaimer">AI 답변은 참고용 초안입니다. 실제 환자 처치 및 장비 수리 전 반드시 공식 매뉴얼과 엔지니어 확인을 거쳐야 합니다.</string>
+
+    <!-- 가이드 상세 -->
+    <string name="guide_title">조치 가이드 상세</string>
+    <string name="guide_summary_label">핵심 조치 요약</string>
+    <string name="guide_steps_label">단계별 조치 체크리스트</string>
+    <string name="guide_photo_label">참고 사진 갤러리</string>
+    <string name="guide_photo_empty">등록된 현장 사진이 없습니다.\n기본 구조 도면이 표시됩니다.</string>
+    <string name="guide_video_label">조치 참고 영상</string>
+    <string name="guide_video_open">영상 열기</string>
+    <string name="guide_video_empty">아직 연결된 영상 링크가 없습니다.</string>
+    <string name="guide_report_button">오류 수정·자료 보완 제보하기</string>
+    <string name="guide_back_cd">이전 화면으로 이동</string>
+
+    <!-- 제보 / 문의 -->
+    <string name="report_title">미등록 자료 제보 및 문의</string>
+    <string name="report_subtitle">앱 용량과 유지보수 부담을 줄이기 위해\n외부 폼(MS Forms / Google Forms)으로 간편하게 접수합니다.</string>
+    <string name="report_open_inapp">앱 안에서 폼 바로 열기</string>
+    <string name="report_open_external">외부 브라우저로 열기</string>
+    <string name="report_open_notice">공지사항 게시판 열기</string>
+    <string name="report_tip_title">제보 시 함께 적어주시면 좋아요</string>
+    <string name="report_tip_body">• 장비 기종명 (예: 5008S, 6008, 4008)\n• 화면에 뜬 정확한 에러코드와 알람 문구\n• 발생 시점 (프라이밍 / 치료 중 / 소독 중)</string>
+    <string name="report_url_label">현재 연결된 폼 주소 (AppConfig.kt에서 수정)</string>
+    <string name="report_close_browser">닫기</string>
+    <string name="report_invalid_url">유효한 https:// 주소가 아닙니다. AppConfig.kt를 확인해 주세요.</string>
+</resources>
